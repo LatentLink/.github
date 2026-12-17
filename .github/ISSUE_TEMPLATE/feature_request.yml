@@ -1,0 +1,34 @@
+name: Feature / research package proposal
+description: Propose a new feature, capability, package, or research artifact.
+title: "[Proposal]: "
+labels: []
+assignees: []
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or gap
+      description: What DICE requirement, property, metric, failure mode, or workflow gap does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed direction
+      description: Keep it outcome-focused; describe scope, interfaces, and non-goals where helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source evidence / references
+      description: Relevant section notes, slide/transcript timestamps, Q&A question numbers, or docs/stack layer(s).
+  - type: textarea
+    id: validation
+    attributes:
+      label: How would we know it works?
+      description: Acceptance criteria, evaluation hooks, tests, or open questions.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context

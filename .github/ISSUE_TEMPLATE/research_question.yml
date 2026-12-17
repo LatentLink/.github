@@ -1,0 +1,29 @@
+name: Research question
+description: Ask or propose a DICE-aligned research question or problem-domain exploration.
+title: "[Research]: "
+labels: []
+assignees: []
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question / problem domain
+      description: What question or problem area should be explored?
+    validations:
+      required: true
+  - type: input
+    id: anchor
+    attributes:
+      label: DICE anchor
+      description: TA, property, metric, failure mode, or stack layer if known.
+      placeholder: e.g., TA1 coordination / Local Control / Evaluation / Layer 02
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant context
+      description: Sources, constraints, assumptions, or related repository notes.
+  - type: textarea
+    id: open
+    attributes:
+      label: What is unresolved?
+      description: Why is this interesting or open, and what would a useful answer look like?
