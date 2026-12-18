@@ -53,6 +53,12 @@ A research workspace for understanding and operationalising the DARPA DICE visio
 
 Defines the boundary between one agent or endpoint and a collective, with Go reference adapters/mocks, service descriptors, domain profile packs, and an independent conformance harness.
 
+### [quay](https://github.com/LatentLink/quay)
+
+**DICE-aligned local inference runtime and engine seam for Linkport adaptors.**
+
+Quay is the onboard runtime and engine substrate behind Linkport's southbound provider ports: model/session lifecycle, resource-aware scheduling, heterogeneous open/closed engine adapters, control and containment hooks, and bounded telemetry.
+
 *More repositories will be added to this directory as research packages and tools mature.*
 
 ## Community &amp; contribution
